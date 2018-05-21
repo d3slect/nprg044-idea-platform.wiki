@@ -17,3 +17,13 @@ The materials are based on IntelliJ [Platform SDK DevGuide](https://www.jetbrain
 1. Open Gradle view (_View - Tool Windows - Gradle_) and run _RunIde_ task (_Tasks - intellij - RunIde_)
 1. In new IDEA instance create new project and file with _.srt_ extension
 1. To generate parser/lexer code right click on _.bnf/.flex_ file and select _Generate Parser Code/Run JFlex Generator_
+
+## References:
+[IntelliJ IDEA](https://www.jetbrains.com/idea/)
+
+[Kotlin programming language](https://kotlinlang.org/)
+
+[IntelliJ Platform SDK DevGuide](https://www.jetbrains.org/intellij/sdk/docs/welcome.html)
+
+[Grammar-Kit github repository](https://github.com/JetBrains/Grammar-Kit) (contains examples of grammars)
+
